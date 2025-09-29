@@ -1,0 +1,6 @@
+@StudentCourseManyToMany_HostAddress = http://localhost:5166
+
+GET {{StudentCourseManyToMany_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

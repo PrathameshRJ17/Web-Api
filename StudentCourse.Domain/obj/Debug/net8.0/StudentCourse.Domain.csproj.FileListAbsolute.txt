@@ -1,0 +1,11 @@
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\bin\Debug\net8.0\StudentCourse.Domain.deps.json
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\bin\Debug\net8.0\StudentCourse.Domain.dll
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\bin\Debug\net8.0\StudentCourse.Domain.pdb
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\StudentCourse.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\StudentCourse.Domain.AssemblyInfoInputs.cache
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\StudentCourse.Domain.AssemblyInfo.cs
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\StudentCourse.Domain.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\StudentCourse.Domain.dll
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\refint\StudentCourse.Domain.dll
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\StudentCourse.Domain.pdb
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Domain\obj\Debug\net8.0\ref\StudentCourse.Domain.dll

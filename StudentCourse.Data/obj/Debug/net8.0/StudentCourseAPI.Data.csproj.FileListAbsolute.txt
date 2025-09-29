@@ -1,0 +1,17 @@
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.csproj.AssemblyReference.cache
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.AssemblyInfoInputs.cache
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.AssemblyInfo.cs
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\bin\Debug\net8.0\StudentCourseAPI.Data.deps.json
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\bin\Debug\net8.0\StudentCourseAPI.Data.runtimeconfig.json
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\bin\Debug\net8.0\StudentCourseAPI.Data.dll
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\bin\Debug\net8.0\StudentCourseAPI.Data.pdb
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\bin\Debug\net8.0\StudentCourse.Domain.dll
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\bin\Debug\net8.0\StudentCourse.Domain.pdb
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentC.F571A95F.Up2Date
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.dll
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\refint\StudentCourseAPI.Data.dll
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.pdb
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\StudentCourseAPI.Data.genruntimeconfig.cache
+D:\kanini-training\Module_6(API)\StudentCourseManyToMany\StudentCourse.Data\obj\Debug\net8.0\ref\StudentCourseAPI.Data.dll

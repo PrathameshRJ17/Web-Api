@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StudentCouAPI.Application\StudentCouAPI.Application.csproj" />
+    <ProjectReference Include="..\StudentCourse.Data\StudentCourseAPI.Data.csproj" />
+  </ItemGroup>
+
+</Project>
